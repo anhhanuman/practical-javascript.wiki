@@ -26,3 +26,8 @@ const myArrayFiltered = nameAndWebsite.filter((el) => {
 console.log(myArrayFiltered);
 
 ```
+
+
+Other example
+
+https://masteringjs.io/tutorials/fundamentals/filter-object
