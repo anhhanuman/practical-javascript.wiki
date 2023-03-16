@@ -18,6 +18,12 @@ name: company
 
 }
 
+Keyword if you don't remember
+`Convert Array of Strings to Array of Objects`
+
+
+`[JS : Convert Array of Strings to Array of Objects](https://stackoverflow.com/questions/52726504/js-convert-array-of-strings-to-array-of-objects)`
+https://stackoverflow.com/questions/52726504/js-convert-array-of-strings-to-array-of-objects
 
 
 ### Other examples:
