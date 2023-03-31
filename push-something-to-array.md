@@ -1,4 +1,4 @@
-1. push an object to empty array
+1. push an **object** to empty array
 
 ```
 let notFoundCompanies = []
@@ -17,7 +17,7 @@ Result:
 ```
 
 
-2. put only a field in an object
+2. put **only a field** in an **inputData object**
 
 ```
 let notFoundCompanies = []
