@@ -1,6 +1,6 @@
 # problems that I resolved so far
 
-###1.  I have an `array of string` notFoundCompanyInputs e.g. ['Apple', 'Tesla']
+### 1.  I have an `array of string` notFoundCompanyInputs e.g. ['Apple', 'Tesla']
 
 I want to create a new array objects which contain name of these companies e.g. 
 ```
@@ -32,5 +32,5 @@ https://stackoverflow.com/questions/52726504/js-convert-array-of-strings-to-arra
 https://www.digitalocean.com/community/tutorials/4-uses-of-javascripts-arraymap-you-should-know
 
 
-# 2. how to map a new array of array objects
+### 2. how to map a new array of array objects
 https://gist.github.com/anhhanuman/740cad13d448c86cc7006732cec4a31d
