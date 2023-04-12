@@ -1,5 +1,6 @@
-# problem
-I have an `array of string` notFoundCompanyInputs e.g. ['Apple', 'Tesla']
+# problems that I resolved so far
+
+###1.  I have an `array of string` notFoundCompanyInputs e.g. ['Apple', 'Tesla']
 
 I want to create a new array objects which contain name of these companies e.g. 
 ```
