@@ -25,7 +25,7 @@ const myArrayFiltered = nameAndWebsite.filter((el) => {
   });
 });
 
-console.log(myArrayFiltered);
+console.log(JSON.stringify(myArrayFiltered));
 
 ```
 
