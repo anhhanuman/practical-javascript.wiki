@@ -1,12 +1,13 @@
 https://stackoverflow.com/questions/31005396/filter-array-of-objects-with-another-array-of-objects
 
 
-Real example is about I have 
+### Given
 - an array of name and website
 - an array of name
 
-I want to filter the array `nameAndWebsite` if it has any name matching with the second array
+### When 
 
+I want to filter the array `nameAndWebsite` if it has any `name` matching
 
 ```
 // Online Javascript Editor for free
