@@ -4,7 +4,8 @@ https://stackoverflow.com/questions/31005396/filter-array-of-objects-with-anothe
 Real example is about I have 
 - an array of name and website
 - an array of name
-I want to filter the array NameAndWebsite if it has any name matching with the second array
+
+I want to filter the array `nameAndWebsite` if it has any name matching with the second array
 
 
 ```
