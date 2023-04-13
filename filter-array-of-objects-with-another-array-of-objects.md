@@ -33,3 +33,7 @@ console.log(JSON.stringify(myArrayFiltered));
 Other example
 
 https://masteringjs.io/tutorials/fundamentals/filter-object
+
+
+
+# scenario 2: I want to filter the array `nameAndWebsite` if it has any `name` *NOT* matching
