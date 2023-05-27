@@ -34,3 +34,41 @@ https://www.digitalocean.com/community/tutorials/4-uses-of-javascripts-arraymap-
 
 ### 2. how to map a new array of array objects
 https://gist.github.com/anhhanuman/740cad13d448c86cc7006732cec4a31d
+
+
+### How to use Javascript .map() for Array of objects
+
+### use case
+#### Create new trasformed array.
+
+```js
+let todoList = [ 
+
+{item_name:"Apple", price:"$5", quantity:1, brand_details: {name:"Golden Delicious", location:"San Francisco"}, isChecked:true},
+
+{item_name:"Bannana", price:"$3", quantity:2, brand_details: {name:"Fuji", location:"San Diego"}, isChecked:false},
+
+{item_name:"Pears", price:"$7", quantity:4, brand_details: {name:"Golden Delicious", location:"San Francisco"}, isChecked:true},
+                         
+{item_name:"Milk", price:"$4", quantity:3, brand_details: {name:"Mother Dairy", location:"California"}, isChecked:false},
+                       
+];
+
+```
+
+```js
+todoList.map(({item_name, price})=>{ 
+
+  return {item_name, price};
+
+});
+
+// [{item_name: "Apple", price: "$5"}
+//  {item_name: "Bannana", price: "$3"}
+//  {item_name: "Pears", price: "$7"}
+//  {item_name: "Milk", price: "$4"}]
+```
+
+
+
+https://contactmentor.com/javascript-map-array-of-objects/
