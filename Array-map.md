@@ -115,5 +115,16 @@ console.log(myfilterArrayObjects)
 
 
 ```
+```
+[
+  [
+    {
+      linkedin: 'https://www.linkedin.com/company/amerco',
+      name: 'AMERCO',
+      website: 'https://amerco.com'
+    }
+  ]
+]
+```
 
 https://contactmentor.com/javascript-map-array-of-objects/
