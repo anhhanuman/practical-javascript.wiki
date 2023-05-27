@@ -69,6 +69,51 @@ todoList.map(({item_name, price})=>{
 //  {item_name: "Milk", price: "$4"}]
 ```
 
+```js
+const arrayObjects = [
+  [
+    {
+      "profile_pic_url": "",
+      "employee_count": 56,
+      "name": "AMERCO",
+      "founded_year": null,
+      "funnelbeam_id": "71a9ff38-1918-11ed-a10f-ba1864936b2e",
+      "linkedin": "https://www.linkedin.com/company/amerco",
+      "company_type": null,
+      "updated_at": "2023-02-01T04:38:08.985000",
+      "created_at": "2022-08-11T01:53:49.522000",
+      "domain": "amerco.com",
+      "background_cover_image_url": "",
+      "industry": null,
+      "company_range": [
+        56,
+        56
+      ],
+      "description": "AMERCO is a company based out of 297 Avenue de Broqueville, Woluwe-Saint-Lambert, Belgium.",
+      "revenue": 13900000.0,
+      "website": "https://amerco.com",
+      "specialities": [],
+      "custom_data": {
+        "industry_info": {
+          "company_industry": null,
+          "company_industry_group": null,
+          "debug": null
+        }
+      },
+      "verified_at": null,
+      "location": {},
+      "status": "COMPLETED",
+      "locations": [],
+      "linkedin_internal_id": "23995301"
+    }
+  ]
+  ];
+const myfilterArrayObjects =  arrayObjects.map(([{linkedin,name,website}])=>{
+    return [{linkedin, name, website}]
+});
+console.log(myfilterArrayObjects)
 
+
+```
 
 https://contactmentor.com/javascript-map-array-of-objects/
